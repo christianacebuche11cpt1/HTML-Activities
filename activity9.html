@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Camp Registration Form</title>
+
+    <style>
+    </style>
+</head>
+
+<body>
+
+    <h1>Family Camp Registration Form</h1>
+
+    <form>
+        <fieldset>
+            <legend>Participant Information</legend>
+
+            <label>Full Name:</label>
+            <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Juan Dela Cruz"
+            ><br><br>
+
+            <label>Address:</label>
+            <input
+                type="text"
+                id="address"
+                name="address"
+                placeholder="123 Rizal St., Cavite"
+            ><br><br>
+
+            <label="email">Email Address:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="juan@email.com"
+            >
+        </fieldset>
+
+        <fieldset>
+            <legend>Camp Details</legend>
+
+            <label>Age Group:</label>
+            <select id="ageGroup" name="ageGroup">
+                <option>Child (6-12)</option>
+                <option>Teen (13-17)</option>
+                <option>Adult (18+)</option>
+                <option>Senior (60+)</option>
+            </select><br><br>
+
+            <label>Meal Preference:</label>
+            <div class="meal-options">
+                <input type="radio" id="regular" name="meal" value="regular">
+                <label for="regular">Regular</label>
+
+                <input type="radio" id="vegetarian" name="meal" value="vegetarian">
+                <label for="vegetarian">Vegetarian</label>
+
+                <input type="radio" id="vegan" name="meal" value="vegan">
+                <label for="vegan">Vegan</label>
+            </div>
+
+            <label for="notes">Special Requests / Additional Notes:</label>
+            <textarea
+                id="notes"
+                name="notes"
+                placeholder="Allergies, mobility needs, etc."
+            ></textarea>
+        </fieldset>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+
+</body>
+</html>
